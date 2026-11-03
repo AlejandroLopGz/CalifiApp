@@ -13,7 +13,7 @@ CBTIS No. 200 · Programación · 3AM PGR · Docente: Mtro. Omar Torres Sánchez
 | Scrum Master | (Alejandro López) |
 | Equipo de desarrollo | (Alejandro López) |
 
-Tablero del proyecto: (pega aquí la liga de tu tablero de GitHub Projects)
+Tablero del proyecto: https://github.com/users/AlejandroLopGz/projects/1
 
 ## Historias de usuario terminadas
 

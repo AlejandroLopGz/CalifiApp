@@ -9,9 +9,9 @@ CBTIS No. 200 · Programación · 3AM PGR · Docente: Mtro. Omar Torres Sánchez
 
 | Rol | Integrante |
 |-----|------------|
-| Product Owner | (Alejandro López) |
-| Scrum Master | (Alejandro López) |
-| Equipo de desarrollo | (Alejandro López) |
+| Product Owner | André Jimenez Alamilla |
+| Scrum Master | Alejandro López Guzmán |
+| Equipo de desarrollo | Alejandro López Guzmán y André Jimenez Alamilla |
 
 Tablero del proyecto: https://github.com/users/AlejandroLopGz/projects/1
 
@@ -23,6 +23,16 @@ Tablero del proyecto: https://github.com/users/AlejandroLopGz/projects/1
 | HU-02 | Capturar calificaciones de 0 a 10 | Terminada |
 | HU-03 | Calcular promedio y estatus (aprueba con 6) | Terminada |
 | HU-04 | Mostrar reporte del grupo | Terminada |
+| HU-05 | Ver la lista del grupo en orden alfabético con su total | Terminada (Sprint 1) |
+| HU-06 | Consultar a un alumno: sus parciales y su promedio | Terminada (Sprint 1) |
+
+## Sprint 1 (9 y 10 de noviembre de 2026)
+
+**Objetivo del Sprint:** que el docente vea su lista de alumnos en orden alfabético y numerada, con el total, y consulte los parciales y el promedio de un alumno sin leer el reporte completo.
+
+Incremento: opciones 5 (HU-05) y 6 (HU-06) del menú, con 5 pruebas nuevas (18 en total).
+
+Lo que aprendimos en la Sprint Review: (se llena en la Sprint Review del martes 10 de noviembre).
 
 ## Cómo ejecutar
 
@@ -40,7 +50,7 @@ Si `python` no se reconoce, usa `py src/main.py`.
 python -m unittest discover -s tests -v
 ```
 
-Debe decir **Ran 13 tests** y **OK**.
+Debe decir **Ran 18 tests** y **OK**.
 
 ## Estructura del proyecto
 
@@ -53,8 +63,17 @@ califiapp/
 │   ├── main.py            (menú de consola)
 │   └── calificaciones.py  (lógica de las HU)
 └── tests/
-    └── test_calificaciones.py  (13 pruebas)
+    └── test_calificaciones.py  (18 pruebas)
 ```
+
+## Definición de Terminado
+
+Una tarjeta pasa a Terminado solo si cumple todo esto:
+
+- [ ] Cumple todos los criterios de aceptación de su historia.
+- [ ] Las pruebas pasan: `Ran 18 tests` y `OK`.
+- [ ] Un compañero del equipo revisó el cambio antes del commit.
+- [ ] El README quedó actualizado.
 
 ## Reglas del equipo para usar Git
 

@@ -11,3 +11,6 @@ __pycache__/
 # Archivos basura que crea Windows
 Thumbs.db
 desktop.ini
+
+# Archivos basura que crea macOS
+.DS_Store
